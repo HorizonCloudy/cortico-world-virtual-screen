@@ -1,0 +1,60 @@
+{
+  "name": "cortico-world-virtual-screen",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Cortico World: screenshot and drive windows on a dedicated target display (virtual display or secondary monitor), with background input that does not move the real cursor by default",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HorizonCloudy/cortico-world-virtual-screen.git"
+  },
+  "homepage": "https://github.com/HorizonCloudy/cortico-world-virtual-screen#readme",
+  "bugs": {
+    "url": "https://github.com/HorizonCloudy/cortico-world-virtual-screen/issues"
+  },
+  "keywords": [
+    "cortico-world",
+    "cortico"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "packageManager": "pnpm@11.28.6",
+  "main": "./src/index.ts",
+  "os": [
+    "win32"
+  ],
+  "cortico": {
+    "kind": "world",
+    "api": 6,
+    "tags": [
+      "computer-use",
+      "external-setup",
+      "sensitive-data",
+      "unsafe",
+      "experimental"
+    ],
+    "describe": "describe.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "CHANGELOG.md",
+    "describe.json"
+  ],
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "jpeg-js": "^0.4.4",
+    "koffi": "^3.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "cortico": "^0.2.22",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
